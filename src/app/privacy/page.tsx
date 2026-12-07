@@ -1,0 +1,3 @@
+export default function PrivacyPage() {
+  return <main className="mx-auto min-h-[70vh] max-w-4xl px-5 py-12 lg:py-20"><p className="text-xs font-bold uppercase tracking-[0.25em] text-[#B08D57]">Legal</p><h1 className="mt-3 text-4xl font-black uppercase">Privacy policy</h1><p className="mt-8 leading-8 text-[#68735A]">CLUSTER FITS collects customer and order information only for order processing and customer support. Order details may be shared with our team through the WhatsApp number supplied on this website. Reasonable access controls and data protection practices are used to protect stored information.</p></main>;
+}

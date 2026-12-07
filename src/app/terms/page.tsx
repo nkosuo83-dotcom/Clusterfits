@@ -1,0 +1,3 @@
+export default function TermsPage() {
+  return <main className="mx-auto min-h-[70vh] max-w-4xl px-5 py-12 lg:py-20"><p className="text-xs font-bold uppercase tracking-[0.25em] text-[#B08D57]">Legal</p><h1 className="mt-3 text-4xl font-black uppercase">Terms & conditions</h1><p className="mt-8 leading-8 text-[#68735A]">By placing an order, you agree to provide accurate delivery and contact information. Product availability, delivery charges and final order acceptance are confirmed through CLUSTER FITS before fulfillment. Images are illustrative and may differ slightly from the final product.</p></main>;
+}
